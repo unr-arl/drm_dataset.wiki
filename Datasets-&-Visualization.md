@@ -11,5 +11,5 @@ Both directories contain .rviz files which are configured to display the relevan
 
 These datasets contain radiation measurements from the array of scintillator detectors, LiDAR point clouds(both raw and registered), odometry from the LOAM solution, point clouds from the depth camera, terrain traversability output from the environmental mapping package, as well as the outputs of the algorithms described in the paper. The experiment dataset was collected during the workshop experiment described in the paper, while the ground truth dataset was obtained by manually commanding the rover to every grid cell location and collecting 45 or more measurements. 
 
-A list of rosbag published topics and their brief description is provided below:
+A list of published topics and their brief description is provided below:
 
