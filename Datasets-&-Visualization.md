@@ -1,5 +1,5 @@
 ## Datasets:
-This page provides datasets collected on-board the RadMapper Robot during the experiments performed and published in:
+This page provides datasets collected on-board the RadMapper Robot during the experiments performed and submitted for publication in the article:
 
 "_Distributed Radiation Field Estimation and Informative Path Planning for Nuclear Environment Characterization_".
 
